@@ -1,0 +1,5 @@
+# Dependencies for Advanced Console Todo Application
+# Rich library for enhanced visual experience
+# Dateutil for natural language date parsing
+rich>=13.0.0
+python-dateutil>=2.8.0
